@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="470" viewBox="0 0 690 470" role="img" aria-labelledby="name desc">
+  <title id="name">Точка на Ялтинской улице, 2</title>
+  <desc id="desc">Схема района. От метро Варшавская ориентируйтесь на Чонгарский бульвар и площадь Академика Вишневского. Бар расположен на западной стороне Ялтинской улицы.</desc>
+  <defs>
+    <radialGradient id="warm">
+      <stop stop-color="#ffad63" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ffad63" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="trees" width="17" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="2" fill="#43443a"/>
+      <circle cx="13" cy="12" r="1.5" fill="#43443a"/>
+    </pattern>
+    <g id="quarter" fill="#302c28">
+      <path d="M1 0h86v17H19v38H1zM31 27h39v17H31zm48 0h26v44H79zM116 0h22v71h-22zm-87 55h40v16H29z"/>
+      <path d="M97 0h9v16h-9zM2 62h16v9H2z" fill="#262320"/>
+    </g>
+    <path id="highway" d="M604 -90 688 580"/>
+    <path id="boulevard" d="M-94 165H632"/>
+    <path id="yalt" d="M233 164V231Q233 255 227 277L178 547"/>
+    <path id="artek" d="M360 170 357 550"/>
+  </defs>
+  <rect width="690" height="470" fill="#191715"/>
+  <g transform="rotate(-7 345 235)">
+    <g fill="#282521">
+      <path d="M-60-60H47V134H-60zM62-60h196v194H62zM271-60H465V52H271zM271 65H465V134H271zM479 -60h106l22 194H479zM639 -60h130v180H665z"/>
+      <path d="M-60 197h102v146H-60zM54 197h155v61l-13 85H54zM-60 355H72V551H-60zM84 355H193l-38 196H84z"/>
+      <path d="M378 197h104v90H378zM497 197h119l11 90H497zM377 300h190v101H377zM377 414h190v133H377zM579 300h51l29 247h-80zM672 151h98v400h-47z"/>
+    </g>
+    <g fill="#302c28">
+      <use href="#quarter" x="-101" y="12"/>
+      <use href="#quarter" x="86" y="47"/>
+      <use href="#quarter" x="305" y="-30"/>
+      <use href="#quarter" x="411" y="317"/>
+      <use href="#quarter" x="411" y="434"/>
+      <use href="#quarter" transform="translate(580 -21) rotate(90)"/>
+      <use href="#quarter" transform="translate(28 206) rotate(90)"/>
+      <use href="#quarter" transform="translate(165 351) rotate(90)"/>
+      <path d="M83 -27h147v27H83zM84 9h138v21H84zm155 0h10v110h-10zM-22 101h40v19h-40z"/>
+      <path d="M283 77h41v45h-41zm57 0h113v14H340zm0 28h113v17H340zM490 79h42v40h-42zm57 0h43v40h-43z"/>
+      <path d="M-20 369h77v20H-20zM16 400h39v60H16zM70 285h65v41H70zm79 0h36l-7 41h-29z"/>
+      <path d="M395 210h39v62h-39zm51 0h20v62h-20zM508 250h95v22h-95zM586 315h33v56h-33zm0 67h38v20h-38zm0 39h41v98h-41z"/>
+      <path d="M675 -47h62V6h-62zm0 67h62v83h-62zm17 152h32v101h-32z"/>
+    </g>
+    <path fill="#252821" d="M255 208H340V314H245z"/>
+    <path fill="url(#trees)" d="M255 208H340V314H245z"/>
+    <path fill="#292622" d="M241 333H338L336 550H201z"/>
+    <g fill="#35312d">
+      <path d="M257 344H325V384H257zM248 400H324V421H248zM244 434H324V454H244zM240 468H324V488H240z"/>
+      <path d="M67 213H194V267H67Z" fill="#47362a" stroke="#815438" stroke-width="1.4"/>
+    </g>
+    <g fill="none" stroke="#3d3934" stroke-width="5">
+      <path d="M-60 94H54V-60M54 94V164M264-60V165M264 59H472V-60M472 59V165M54 35H264M54-20H264M472 51H580L593 165"/>
+      <path d="M-60 349H213M46 164V349M78 350V550M360 293H653M360 407H567M489 165V293M573 293V545M231 323H360"/>
+      <path d="M678-50 752 550M655 135H765M651 325H765"/>
+    </g>
+    <g fill="none" stroke="#48423c">
+      <use href="#highway" stroke-width="44"/>
+      <use href="#yalt" stroke-width="21"/>
+      <use href="#artek" stroke-width="21"/>
+      <use href="#boulevard" stroke-width="37"/>
+      <use href="#highway" stroke="#292723" stroke-width="5"/>
+      <use href="#boulevard" stroke="#303028" stroke-width="9"/>
+      <path d="M233 167V193M360 167V193M490 170V193" stroke-width="10"/>
+    </g>
+    <g fill="#c1b6a9" font-family="Manrope,Arial,sans-serif" font-size="18" paint-order="stroke" stroke="#191715" stroke-opacity=".8" stroke-width="4" stroke-linejoin="round">
+      <text x="195" y="130">Чонгарский бульвар</text>
+      <text transform="translate(178 421) rotate(-80)">Ялтинская ул.</text>
+      <text transform="translate(390 428) rotate(-89.5)">Артековская ул.</text>
+      <text transform="translate(617 405) rotate(-97.2)">Варшавское ш.</text>
+    </g>
+  </g>
+  <g transform="translate(525 142)">
+    <circle r="20" fill="#191715"/>
+    <circle r="16" fill="#e67368"/>
+    <path fill="#191715" d="M-12 7h8V5h-2l2-5 4 8 4-8 2 5H4v2h8V5h-1L5-9 0 1-5-9-11 5h-1Z"/>
+    <text x="0" y="48" text-anchor="middle" fill="#f7efe3" font-family="Manrope,Arial,sans-serif" font-weight="600" font-size="22" paint-order="stroke" stroke="#191715" stroke-width="6" stroke-linejoin="round">Варшавская</text>
+  </g>
+  <g transform="translate(177 260)">
+    <circle r="97" fill="url(#warm)"/>
+    <g stroke="#ffad63" fill="none">
+      <circle r="38" stroke-opacity=".27"/>
+      <circle r="23" stroke-opacity=".56"/>
+    </g>
+    <circle r="10" fill="#ffad63" stroke="#191715" stroke-width="3"/>
+    <text x="-28" y="8" text-anchor="end" fill="#ffad63" font-family="Manrope,Arial,sans-serif" font-weight="700" font-size="30" paint-order="stroke" stroke="#261e17" stroke-width="6" stroke-linejoin="round">Точка</text>
+  </g>
+</svg>
